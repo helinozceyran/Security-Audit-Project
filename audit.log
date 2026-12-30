@@ -1,0 +1,7 @@
+2026-12-11 14:44:15,706 | INFO | Tarama başladı | root=C:\Users\Bilgisayar\Desktop\SecurityAudit_Project\test_environment
+2026-12-11 14:44:41,819 | INFO | İlk baseline oluşturuldu | nesne=6
+2026-12-11 14:44:42,048 | INFO | Tarama tamamlandı | nesne=6 | bulgu=0
+2026-12-11 14:51:15,508 | INFO | Tarama başladı | root=C:\Users\Bilgisayar\Desktop\SecurityAudit_Project\test_environment
+2026-12-11 14:51:28,962 | INFO | Tarama tamamlandı | nesne=6 | bulgu=0
+2026-12-11 14:54:12,694 | INFO | Tarama başladı | root=C:\Users\Bilgisayar\Desktop\SecurityAudit_Project\test_environment
+2026-12-11 14:54:23,874 | INFO | Tarama tamamlandı | nesne=6 | bulgu=0

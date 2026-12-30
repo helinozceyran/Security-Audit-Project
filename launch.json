@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Security Audit - Test klasörünü tara",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": ["scan", "--path", "${workspaceFolder}/test_environment"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Security Audit - Test klasörünü oluştur",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": ["init-test"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

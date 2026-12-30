@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "lab_policies": {
+    "config.ini": {
+      "expected_mode": "0600",
+      "risk": "Kritik",
+      "description": "Test ortamındaki kritik yapılandırma dosyası; yalnızca sahibi okuyup yazabilmelidir."
+    },
+    "private.key": {
+      "expected_mode": "0600",
+      "risk": "Yüksek",
+      "description": "Örnek özel anahtar; grup ve diğer kullanıcı erişimi olmamalıdır."
+    },
+    "backup.txt": {
+      "expected_mode": "0640",
+      "risk": "Orta",
+      "description": "Test yedek dosyası için beklenen izin."
+    },
+    "shared": {
+      "expected_mode": "1777",
+      "risk": "Yüksek",
+      "requires_sticky_bit": true,
+      "description": "Paylaşılan test dizininde sticky bit bulunmalıdır."
+    }
+  },
+  "linux_system_policies": {
+    "/etc/passwd": {"expected_mode": "0644", "max_mode": "0644", "critical": true},
+    "/etc/group": {"expected_mode": "0644", "max_mode": "0644", "critical": true},
+    "/etc/shadow": {"expected_mode": "0640", "max_mode": "0640", "critical": true},
+    "/etc/sudoers": {"expected_mode": "0440", "max_mode": "0440", "critical": true},
+    "/etc/hosts": {"expected_mode": "0644", "max_mode": "0644", "critical": true},
+    "/etc/crontab": {"expected_mode": "0644", "max_mode": "0644", "critical": true},
+    "/root": {"expected_mode": "0700", "max_mode": "0700", "critical": true},
+    "/tmp": {"expected_mode": "1777", "max_mode": "1777", "critical": true}
+  },
+  "approved_suid_paths": [],
+  "windows": {
+    "broad_principal_sids": ["S-1-1-0", "S-1-5-11", "S-1-5-32-545"],
+    "broad_principal_names": ["Everyone", "NT AUTHORITY\\Authenticated Users", "BUILTIN\\Users"],
+    "critical_roots": ["%WINDIR%\\System32\\config", "%ProgramFiles%", "%ProgramFiles(x86)%", "%ProgramData%"],
+    "sensitive_names": ["private.key", "id_rsa", "id_ed25519", "server.key"],
+    "sensitive_extensions": [".key", ".pem", ".p12", ".pfx"]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "created_at": "2026-12-11T14:44:41+03:00",
+  "scan_root": "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment",
+  "entries": {
+    "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment": {
+      "path": "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment",
+      "type": "directory",
+      "inode": 2814749767589297,
+      "uid": 0,
+      "gid": 0,
+      "owner": null,
+      "group": null,
+      "mode_octal": null,
+      "critical": false,
+      "sensitive": false,
+      "sha256": null,
+      "acl_hash": null
+    },
+    "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\backup.txt": {
+      "path": "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\backup.txt",
+      "type": "file",
+      "inode": 2533274790878670,
+      "uid": 0,
+      "gid": 0,
+      "owner": null,
+      "group": null,
+      "mode_octal": null,
+      "critical": false,
+      "sensitive": false,
+      "sha256": "2f30e9bd1c8882488744db56f76a5c2dc286f30237c3f545c0c80a9845cf533f",
+      "acl_hash": null
+    },
+    "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\config.ini": {
+      "path": "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\config.ini",
+      "type": "file",
+      "inode": 3096224744317908,
+      "uid": 0,
+      "gid": 0,
+      "owner": null,
+      "group": null,
+      "mode_octal": null,
+      "critical": true,
+      "sensitive": true,
+      "sha256": "286c583c650ba2195760774448ed67d1be01addb442f6bc8639ab1e28269bd64",
+      "acl_hash": null
+    },
+    "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\private.key": {
+      "path": "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\private.key",
+      "type": "file",
+      "inode": 2533274790925688,
+      "uid": 0,
+      "gid": 0,
+      "owner": null,
+      "group": null,
+      "mode_octal": null,
+      "critical": true,
+      "sensitive": true,
+      "sha256": "b2878dc98fc7ff545aec7456213aa9b3d79f1dec024cf53081090d57189f4117",
+      "acl_hash": null
+    },
+    "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\shared": {
+      "path": "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\shared",
+      "type": "directory",
+      "inode": 5348024558018759,
+      "uid": 0,
+      "gid": 0,
+      "owner": null,
+      "group": null,
+      "mode_octal": null,
+      "critical": false,
+      "sensitive": false,
+      "sha256": null,
+      "acl_hash": null
+    },
+    "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\shared\\README.txt": {
+      "path": "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\shared\\README.txt",
+      "type": "file",
+      "inode": 9570149208680498,
+      "uid": 0,
+      "gid": 0,
+      "owner": null,
+      "group": null,
+      "mode_octal": null,
+      "critical": false,
+      "sensitive": false,
+      "sha256": "962d061bc052e34a2e0c36a9d7a72d013756b7f5c72b208b96ae7a3821379d3d",
+      "acl_hash": null
+    }
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "generated_at": "2026-12-11T14:54:23+03:00",
+  "platform": "Windows",
+  "scan_root": "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment",
+  "baseline_status": "Karşılaştırıldı (0 değişiklik)",
+  "summary": {
+    "user_count": 7,
+    "group_count": 20,
+    "object_count": 6,
+    "file_count": 4,
+    "directory_count": 2,
+    "symlink_count": 0,
+    "violation_count": 0,
+    "risk_counts": {
+      "Kritik": 0,
+      "Yüksek": 0,
+      "Orta": 0,
+      "İnceleme": 0,
+      "Düşük": 0
+    },
+    "scan_error_count": 0
+  },
+  "users": {
+    "platform": "Windows",
+    "items": [
+      {
+        "name": "Administrator",
+        "sid": "S-1-5-21-1898660600-1240798733-4215951956-500",
+        "enabled": false,
+        "last_logon": null,
+        "password_required": true
+      },
+      {
+        "name": "Bilgisayar",
+        "sid": "S-1-5-21-1898660600-1240798733-4215951956-1001",
+        "enabled": true,
+        "last_logon": "2026-12-11T11:39:24.5421033+03:00",
+        "password_required": false
+      },
+      {
+        "name": "CodexSandboxOffline",
+        "sid": "S-1-5-21-1898660600-1240798733-4215951956-1004",
+        "enabled": true,
+        "last_logon": "2026-12-11T00:49:39.8540191+03:00",
+        "password_required": true
+      },
+      {
+        "name": "CodexSandboxOnline",
+        "sid": "S-1-5-21-1898660600-1240798733-4215951956-1005",
+        "enabled": true,
+        "last_logon": null,
+        "password_required": true
+      },
+      {
+        "name": "Guest",
+        "sid": "S-1-5-21-1898660600-1240798733-4215951956-501",
+        "enabled": false,
+        "last_logon": null,
+        "password_required": false
+      },
+      {
+        "name": "Varsay�lanHesap",
+        "sid": "S-1-5-21-1898660600-1240798733-4215951956-503",
+        "enabled": false,
+        "last_logon": null,
+        "password_required": false
+      },
+      {
+        "name": "WDAGUtilityAccount",
+        "sid": "S-1-5-21-1898660600-1240798733-4215951956-504",
+        "enabled": false,
+        "last_logon": null,
+        "password_required": true
+      }
+    ],
+    "error": null
+  },
+  "groups": {
+    "platform": "Windows",
+    "items": [
+      {
+        "name": "CodexSandboxUsers",
+        "sid": "S-1-5-21-1898660600-1240798733-4215951956-1003",
+        "is_privileged": false,
+        "members": [
+          {
+            "name": "DESKTOP-IAMSLRI\\CodexSandboxOffline",
+            "sid": "S-1-5-21-1898660600-1240798733-4215951956-1004",
+            "object_class": "User"
+          },
+          {
+            "name": "DESKTOP-IAMSLRI\\CodexSandboxOnline",
+            "sid": "S-1-5-21-1898660600-1240798733-4215951956-1005",
+            "object_class": "User"
+          }
+        ],
+        "member_error": null
+      },
+      {
+        "name": "Administrators",
+        "sid": "S-1-5-32-544",
+        "is_privileged": true,
+        "members": [
+          {
+            "name": "DESKTOP-IAMSLRI\\Administrator",
+            "sid": "S-1-5-21-1898660600-1240798733-4215951956-500",
+            "object_class": "User"
+          },
+          {
+            "name": "DESKTOP-IAMSLRI\\Bilgisayar",
+            "sid": "S-1-5-21-1898660600-1240798733-4215951956-1001",
+            "object_class": "User"
+          }
+        ],
+        "member_error": null
+      },
+      {
+        "name": "Backup Operators",
+        "sid": "S-1-5-32-551",
+        "is_privileged": false,
+        "members": [],
+        "member_error": null
+      },
+      {
+        "name": "Cihaz Sahipleri",
+        "sid": "S-1-5-32-583",
+        "is_privileged": false,
+        "members": [],
+        "member_error": null
+      },
+      {
+        "name": "Cryptographic Operators",
+        "sid": "S-1-5-32-569",
+        "is_privileged": false,
+        "members": [],
+        "member_error": null
+      },
+      {
+        "name": "Distributed COM Users",
+        "sid": "S-1-5-32-562",
+        "is_privileged": false,
+        "members": [],
+        "member_error": null
+      },
+      {
+        "name": "Eri�im Denetimi Yard�m Operat�rleri",
+        "sid": "S-1-5-32-579",
+        "is_privileged": false,
+        "members": [],
+        "member_error": null
+      },
+      {
+        "name": "Event Log Readers",
+        "sid": "S-1-5-32-573",
+        "is_privileged": false,
+        "members": [],
+        "member_error": null
+      },
+      {
+        "name": "Guests",
+        "sid": "S-1-5-32-546",
+        "is_privileged": false,
+        "members": [
+          {
+            "name": "DESKTOP-IAMSLRI\\Guest",
+            "sid": "S-1-5-21-1898660600-1240798733-4215951956-501",
+            "object_class": "User"
+          }
+        ],
+        "member_error": null
+      },
+      {
+        "name": "Hyper-V Y�neticileri",
+        "sid": "S-1-5-32-578",
+        "is_privileged": false,
+        "members": [],
+        "member_error": null
+      },
+      {
+        "name": "IIS_IUSRS",
+        "sid": "S-1-5-32-568",
+        "is_privileged": false,
+        "members": [
+          {
+            "name": "NT AUTHORITY\\IUSR",
+            "sid": "S-1-5-17",
+            "object_class": "Group"
+          }
+        ],
+        "member_error": null
+      },
+      {
+        "name": "Network Configuration Operators",
+        "sid": "S-1-5-32-556",
+        "is_privileged": false,
+        "members": [],
+        "member_error": null
+      },
+      {
+        "name": "Performance Log Users",
+        "sid": "S-1-5-32-559",
+        "is_privileged": false,
+        "members": [],
+        "member_error": null
+      },
+      {
+        "name": "Performance Monitor Users",
+        "sid": "S-1-5-32-558",
+        "is_privileged": false,
+        "members": [],
+        "member_error": null
+      },
+      {
+        "name": "Power Users",
+        "sid": "S-1-5-32-547",
+        "is_privileged": false,
+        "members": [],
+        "member_error": null
+      },
+      {
+        "name": "Remote Desktop Users",
+        "sid": "S-1-5-32-555",
+        "is_privileged": false,
+        "members": [],
+        "member_error": null
+      },
+      {
+        "name": "Replicator",
+        "sid": "S-1-5-32-552",
+        "is_privileged": false,
+        "members": [],
+        "member_error": null
+      },
+      {
+        "name": "Sistem Taraf�ndan Y�netilen Hesaplar Grubu",
+        "sid": "S-1-5-32-581",
+        "is_privileged": false,
+        "members": [
+          {
+            "name": "DESKTOP-IAMSLRI\\Varsay�lanHesap",
+            "sid": "S-1-5-21-1898660600-1240798733-4215951956-503",
+            "object_class": "User"
+          }
+        ],
+        "member_error": null
+      },
+      {
+        "name": "Users",
+        "sid": "S-1-5-32-545",
+        "is_privileged": false,
+        "members": [
+          {
+            "name": "DESKTOP-IAMSLRI\\CodexSandboxOffline",
+            "sid": "S-1-5-21-1898660600-1240798733-4215951956-1004",
+            "object_class": "User"
+          },
+          {
+            "name": "DESKTOP-IAMSLRI\\CodexSandboxOnline",
+            "sid": "S-1-5-21-1898660600-1240798733-4215951956-1005",
+            "object_class": "User"
+          },
+          {
+            "name": "NT AUTHORITY\\Authenticated Users",
+            "sid": "S-1-5-11",
+            "object_class": "Group"
+          },
+          {
+            "name": "NT AUTHORITY\\INTERACTIVE",
+            "sid": "S-1-5-4",
+            "object_class": "Group"
+          }
+        ],
+        "member_error": null
+      },
+      {
+        "name": "Uzaktan Y�netim Kullan�c�lar�",
+        "sid": "S-1-5-32-580",
+        "is_privileged": false,
+        "members": [],
+        "member_error": null
+      }
+    ],
+    "error": null
+  },
+  "inventory": [
+    {
+      "path": "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment",
+      "relative_path": ".",
+      "type": "directory",
+      "inode": 2814749767589297,
+      "uid": 0,
+      "gid": 0,
+      "owner": null,
+      "group": null,
+      "mode_octal": null,
+      "mode_int": null,
+      "size": 0,
+      "mtime": "2026-12-11T09:40:38+03:00",
+      "ctime": "2026-12-11T14:41:34+03:00",
+      "sha256": null,
+      "hash_error": null,
+      "critical": false,
+      "sensitive": false,
+      "special_bits": null,
+      "acl_owner": null,
+      "acl": [],
+      "acl_error": "ACL bilgisi alınamadı.",
+      "scan_status": "partial"
+    },
+    {
+      "path": "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\backup.txt",
+      "relative_path": "backup.txt",
+      "type": "file",
+      "inode": 2533274790878670,
+      "uid": 0,
+      "gid": 0,
+      "owner": null,
+      "group": null,
+      "mode_octal": null,
+      "mode_int": null,
+      "size": 46,
+      "mtime": "2026-12-11T09:40:36+03:00",
+      "ctime": "2026-12-11T14:41:34+03:00",
+      "sha256": "2f30e9bd1c8882488744db56f76a5c2dc286f30237c3f545c0c80a9845cf533f",
+      "hash_error": null,
+      "critical": false,
+      "sensitive": false,
+      "special_bits": null,
+      "acl_owner": null,
+      "acl": [],
+      "acl_error": "ACL bilgisi alınamadı.",
+      "scan_status": "partial"
+    },
+    {
+      "path": "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\config.ini",
+      "relative_path": "config.ini",
+      "type": "file",
+      "inode": 3096224744317908,
+      "uid": 0,
+      "gid": 0,
+      "owner": null,
+      "group": null,
+      "mode_octal": null,
+      "mode_int": null,
+      "size": 33,
+      "mtime": "2026-12-11T09:40:38+03:00",
+      "ctime": "2026-12-11T14:41:34+03:00",
+      "sha256": "286c583c650ba2195760774448ed67d1be01addb442f6bc8639ab1e28269bd64",
+      "hash_error": null,
+      "critical": true,
+      "sensitive": true,
+      "special_bits": null,
+      "acl_owner": null,
+      "acl": [],
+      "acl_error": "ACL bilgisi alınamadı.",
+      "scan_status": "partial"
+    },
+    {
+      "path": "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\private.key",
+      "relative_path": "private.key",
+      "type": "file",
+      "inode": 2533274790925688,
+      "uid": 0,
+      "gid": 0,
+      "owner": null,
+      "group": null,
+      "mode_octal": null,
+      "mode_int": null,
+      "size": 50,
+      "mtime": "2026-12-11T09:39:14+03:00",
+      "ctime": "2026-12-11T14:41:34+03:00",
+      "sha256": "b2878dc98fc7ff545aec7456213aa9b3d79f1dec024cf53081090d57189f4117",
+      "hash_error": null,
+      "critical": true,
+      "sensitive": true,
+      "special_bits": null,
+      "acl_owner": null,
+      "acl": [],
+      "acl_error": "ACL bilgisi alınamadı.",
+      "scan_status": "partial"
+    },
+    {
+      "path": "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\shared",
+      "relative_path": "shared",
+      "type": "directory",
+      "inode": 5348024558018759,
+      "uid": 0,
+      "gid": 0,
+      "owner": null,
+      "group": null,
+      "mode_octal": null,
+      "mode_int": null,
+      "size": 0,
+      "mtime": "2026-12-11T09:39:14+03:00",
+      "ctime": "2026-12-11T14:41:34+03:00",
+      "sha256": null,
+      "hash_error": null,
+      "critical": false,
+      "sensitive": false,
+      "special_bits": null,
+      "acl_owner": null,
+      "acl": [],
+      "acl_error": "ACL bilgisi alınamadı.",
+      "scan_status": "partial"
+    },
+    {
+      "path": "C:\\Users\\Bilgisayar\\Desktop\\SecurityAudit_Project\\test_environment\\shared\\README.txt",
+      "relative_path": "shared\\README.txt",
+      "type": "file",
+      "inode": 9570149208680498,
+      "uid": 0,
+      "gid": 0,
+      "owner": null,
+      "group": null,
+      "mode_octal": null,
+      "mode_int": null,
+      "size": 52,
+      "mtime": "2026-12-11T09:39:14+03:00",
+      "ctime": "2026-12-11T14:41:34+03:00",
+      "sha256": "962d061bc052e34a2e0c36a9d7a72d013756b7f5c72b208b96ae7a3821379d3d",
+      "hash_error": null,
+      "critical": false,
+      "sensitive": false,
+      "special_bits": null,
+      "acl_owner": null,
+      "acl": [],
+      "acl_error": "ACL bilgisi alınamadı.",
+      "scan_status": "partial"
+    }
+  ],
+  "baseline_changes": [],
+  "findings": [],
+  "scan_errors": []
+}
